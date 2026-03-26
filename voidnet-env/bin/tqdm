@@ -1,0 +1,6 @@
+#!/media/cybertarr-a/359a6e28-9bc2-4e2c-9ca1-d2e8b64fde6b/VOIDNET/voidnet-env/bin/python3
+import sys
+from tqdm.cli import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())
